@@ -1,0 +1,7 @@
+# Ignore local secrets & large files
+passwords.txt
+wordlist.txt
+*.pyc
+__pycache__/
+.env
+.vscode/
